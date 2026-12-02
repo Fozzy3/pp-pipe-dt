@@ -1,0 +1,3 @@
+# Saved reference papers and the manuscript are not code: keep them out of the language bar
+"references files/**" linguist-documentation
+manuscript/** linguist-documentation
